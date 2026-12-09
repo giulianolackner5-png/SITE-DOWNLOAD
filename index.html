@@ -2,23 +2,141 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Télécharger mon fichier</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antartique OS - Téléchargements</title>
     <style>
-        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; }
-        .bouton {
-            background-color: #007BFF;
-            color: white;
-            padding: 15px 30px;
-            text-decoration: none;
-            border-radius: 8px;
-            font-size: 18px;
+        /* --- DESIGN GLOBAL --- */
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #0b132b;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+            margin: 0;
         }
-        .bouton:hover { background-color: #0056b3; }
+        h1 { color: #5bc0be; margin-bottom: 5px; }
+        p.sous-titre { color: #a8dadc; margin-bottom: 40px; }
+
+        .conteneur {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            width: 100%;
+            max-width: 550px;
+        }
+
+        /* --- STYLES DES TEMPLATES DE BOUTONS --- */
+        .carte {
+            background-color: #1c2541;
+            border: 1px solid #3a506b;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Bordure spéciale pour la dernière version */
+        .carte.principale {
+            border: 2px solid #5bc0be;
+            background-color: #232f52;
+        }
+
+        .infos h3 { margin: 0 0 5px 0; font-size: 18px; }
+        .infos span { font-size: 13px; color: #8d99ae; }
+
+        .badge {
+            background-color: #5bc0be;
+            color: #0b132b;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        /* Couleurs des boutons */
+        .btn {
+            text-decoration: none;
+            font-weight: bold;
+            padding: 12px 20px;
+            border-radius: 6px;
+            transition: 0.2s;
+            white-space: nowrap;
+        }
+        .btn-cyan { background-color: #5bc0be; color: #0b132b; }
+        .btn-cyan:hover { background-color: #6fffe9; }
+
+        .btn-gris { background-color: #3a506b; color: #ffffff; }
+        .btn-gris:hover { background-color: #4f6d91; }
+
+        .btn-vert { background-color: #2ec4b6; color: #0b132b; }
+        .btn-vert:hover { background-color: #48e5d6; }
     </style>
 </head>
 <body>
 
-    <a href="AnthartiqeOS-IPA.zip" download class="bouton">Télécharger le fichier</a>
+    <h1>Antartique OS</h1>
+    <p class="sous-titre">Centre de téléchargement officiel</p>
+
+    <div class="conteneur">
+
+        <!-- ======================================================= -->
+        <!-- TEMPLATE 1 : DERNIÈRE VERSION (Mis en avant)            -->
+        <!-- ======================================================= -->
+        <div class="carte principale">
+            <div class="infos">
+                <h3>Antartique OS v0.2 <span class="badge">NOUVEAU</span></h3>
+                <span>Fichier ISO • 45 Mo • Dernière mise à jour test</span>
+            </div>
+            <!-- METTEZ VOTRE LIEN RAW CI-DESSOUS -->
+            <a href="https://github.com/giulianolackner5-png/IPA-TEST/actions/runs/48286042458/artifacts/16274412107" download class="btn btn-cyan">Télécharger</a>
+        </div>
+
+
+        <!-- ======================================================= -->
+        <!-- TEMPLATE 2 : ANCIENNE VERSION (Bouton discret)          -->
+        <!-- ======================================================= -->
+        <div class="carte">
+            <div class="infos">
+                <h3>Antartique OS v0.1</h3>
+                <span>Fichier ISO • 32 Mo • Version initiale</span>
+            </div>
+            <!-- METTEZ VOTRE LIEN RAW CI-DESSOUS -->
+            <a href="METTRE_LIEN_RAW_ICI" download class="btn btn-gris">Télécharger</a>
+        </div>
+
+
+        <!-- ======================================================= -->
+        <!-- TEMPLATE 3 : FICHIER DE MISE À JOUR / SCRIPT            -->
+        <!-- ======================================================= -->
+        <div class="carte">
+            <div class="infos">
+                <h3>Patch de mise à jour v0.2</h3>
+                <span>Script SH / ZIP • 12 Ko • Pour mettre à jour l'OS</span>
+            </div>
+            <!-- METTEZ VOTRE LIEN RAW CI-DESSOUS -->
+            <a href="METTRE_LIEN_RAW_ICI" download class="btn btn-vert">Installer le patch</a>
+        </div>
+
+
+        <!-- ======================================================= -->
+        <!-- TEMPLATE VIERGE À COPIER-COLLER POUR AJOUTER UN BOUTON  -->
+        <!-- ======================================================= -->
+        <!--
+        <div class="carte">
+            <div class="infos">
+                <h3>NOM DU FICHIER</h3>
+                <span>DESCRIPTION • TAILLE</span>
+            </div>
+            <a href="METTRE_LIEN_RAW_ICI" download class="btn btn-cyan">Télécharger</a>
+        </div>
+        -->
+
+    </div>
 
 </body>
 </html>
